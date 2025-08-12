@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"/>
+<title>Rugby Union Superstar</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="app.css">
+<meta name="theme-color" content="#072b33">
+</head>
+<body>
+<div id="app">
+  <aside id="sidebar">
+    <h1 id="gametitle">Rugby Union Superstar</h1>
+    <div class="menu">
+      <button id="btnNew" class="btn primary">New Career</button>
+      <button id="btnContinue" class="btn">Continue</button>
+      <button id="btnHow" class="btn">How to Play</button>
+      <button id="btnStats" class="btn">Career Stats</button>
+      <hr/>
+      <label>Position
+        <select id="selPosition">
+          <option>Fullback</option><option>Wing</option><option>Fly-Half</option><option>Center</option>
+          <option>Flanker</option><option>Lock</option><option>Prop</option><option>Hooker</option>
+        </select>
+      </label>
+      <label>Style
+        <select id="selStyle"><option>Run</option><option>Pass</option><option>Kick</option></select>
+      </label>
+      <div class="controls">
+        <button id="btnTrain" class="btn">Train</button>
+        <button id="btnRest" class="btn">Rest</button>
+        <button id="btnMatch" class="btn primary">Play Match</button>
+      </div>
+      <div class="small">Tip: On iPhone/iPad open in Safari → Share → Add to Home Screen to install.</div>
+      <div class="row-bottom">
+        <button id="btnSave" class="btn ghost">Save</button>
+        <button id="btnExport" class="btn ghost">Export Save</button>
+      </div>
+    </div>
+  </aside>
+
+  <main id="maincol">
+    <canvas id="gameCanvas" width="960" height="640"></canvas>
+    <div id="hud">
+      <div id="summary"></div>
+      <div id="events" class="log"></div>
+    </div>
+  </main>
+</div>
+
+<script src="ui.js"></script>
+<script src="game.js"></script>
+</body>
+</html>
